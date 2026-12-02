@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261202-190359-ghw4",
+      "title": "Luscious Apol Pai",
+      "commanders": [
+        "Luscious Apol Pai"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2026-12-02T09:03:59.000Z",
+      "dateEnd": "2026-12-02T10:33:01.935Z",
+      "dateLabel": "12/2/2026, 7:03:59 PM - 12/2/2026, 8:33:01 PM",
+      "url": "https://leatheenchung14-ux.github.io/rlchunggw2/?report=20261202-190359-ghw4",
+      "publishedBy": "leatheenchung14-ux",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261202-190359-b530",
       "title": "Luscious Apol Pai",
       "commanders": [
