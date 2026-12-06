@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-192631-du17",
+      "title": "Napalm Phantasm",
+      "commanders": [
+        "Napalm Phantasm"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2026-12-06T09:26:31.000Z",
+      "dateEnd": "2026-12-06T11:04:17.827Z",
+      "dateLabel": "12/6/2026, 7:26:31 PM - 12/6/2026, 9:04:17 PM",
+      "url": "https://leatheenchung14-ux.github.io/rlchunggw2/?report=20261206-192631-du17",
+      "publishedBy": "leatheenchung14-ux",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261204-190139-6gwp",
       "title": "Markus Is One",
       "commanders": [
