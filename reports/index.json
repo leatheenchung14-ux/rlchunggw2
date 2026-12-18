@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261218-181828-42r5",
+      "title": "Big Apol Pai, Luscious Apol Pai",
+      "commanders": [
+        "Big Apol Pai",
+        "Luscious Apol Pai"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2026-12-18T08:18:28.000Z",
+      "dateEnd": "2026-12-18T09:46:40.284Z",
+      "dateLabel": "12/18/2026, 6:18:28 PM - 12/18/2026, 7:46:40 PM",
+      "url": "https://leatheenchung14-ux.github.io/rlchunggw2/?report=20261218-181828-42r5",
+      "publishedBy": "leatheenchung14-ux",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261214-192418-cunx",
       "title": "Miss Léading",
       "commanders": [
